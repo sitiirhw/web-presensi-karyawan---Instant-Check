@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aquamarine-fish-440283.hostingersite.com/sitemap.xml

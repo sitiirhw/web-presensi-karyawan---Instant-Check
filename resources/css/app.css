@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+    font-family: "Montserrat", sans-serif;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.btn-enabled {
+    @apply bg-red-900 text-white hover:bg-red-800;
+}
+
+.btn-disabled {
+    @apply bg-rose-50 text-black;
+}
